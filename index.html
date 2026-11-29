@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#66033c">
+  <title>Парикмахерская №1 — стрижки на Маршала Захарова, 39</title>
+  <meta name="description" content="Парикмахерская №1 в Санкт-Петербурге: мужские стрижки 500–800 ₽, женские до 1 000 ₽. Маршала Захарова, 39. Запись: +7 (812) 923-75-76.">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="details.css">
+  <script src="app.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Парикмахерская №1","telephone":"+78129237576","address":{"@type":"PostalAddress","streetAddress":"улица Маршала Захарова, 39","addressLocality":"Санкт-Петербург","postalCode":"198330","addressCountry":"RU"},"openingHours":["Mo-Su 10:00-20:00"],"hasMap":"https://yandex.ru/maps/org/parikmakherskaya_1/239424786656/"}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Парикмахерская номер 1, на главную"><img class="logo-mark" src="assets/logo.png" width="64" height="64" alt=""><span class="brand-name">Парикмахерская<span class="brand-number">номер 1</span></span></a>
+    <nav class="nav" id="navigation" aria-label="Основная навигация">
+      <a href="#services">Услуги и цены</a><a href="#photos">Фото</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+    </nav>
+    <button class="btn btn-primary header-book" data-book>Записаться</button>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Хорошая<br>стрижка.<em>Лёгкое настроение.</em></h1>
+        <div class="hero-actions"><button class="btn btn-primary" data-book>Записаться на стрижку</button><a class="btn btn-outline" href="#services">Посмотреть цены</a></div>
+        <a class="hero-location" href="#contacts"><svg width="17" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>Маршала Захарова, 39 · ежедневно 10:00–20:00</a>
+      </div>
+      <figure class="hero-visual"><img class="hero-photo" src="assets/hair-inspiration.jpg" width="1120" height="1400" alt="Каштановое каре — вдохновение для нового образа" fetchpriority="high"><figcaption class="photo-caption"><span>Вдохновение для образа</span><span>Стрижки · Цвет · Уход</span></figcaption><span class="hero-stamp" aria-hidden="true">Время<br><i>для себя</i></span></figure>
+    </section>
+
+    <section class="services shell" id="services" aria-labelledby="services-title">
+      <div class="section-top reveal"><p class="section-kicker">Услуги и цены</p><h2 id="services-title">Немного перемен.<br><em>Много удовольствия.</em></h2><p class="section-intro">Новая форма, свежий цвет или аккуратная укладка. Выберите, с чего начнётся ваш образ.</p></div>
+      <div class="service-tabs" role="tablist" aria-label="Категории услуг"><button class="tab" role="tab" id="tab-cuts" aria-controls="panel-cuts" aria-selected="true" tabindex="0">Стрижки</button><button class="tab" role="tab" id="tab-color" aria-controls="panel-color" aria-selected="false" tabindex="-1">Окрашивание и уход</button></div>
+      <div class="price-list" role="tabpanel" id="panel-cuts" aria-labelledby="tab-cuts" tabindex="0">
+        <div class="price-row"><div><h3>Мужская стрижка</h3><p>Обновить форму или подобрать новую</p></div><span class="price-value">500–800 ₽</span><button class="service-book" data-book="Мужская стрижка">Записаться</button></div>
+        <div class="price-row"><div><h3>Женская стрижка</h3><p>От лёгкого обновления до смены образа</p></div><span class="price-value">до 1 000 ₽</span><button class="service-book" data-book="Женская стрижка">Записаться</button></div>
+        <div class="price-row"><div><h3>Чёлка и кончики</h3><p>Небольшой штрих к привычной стрижке</p></div><span class="price-value price-consult">Уточнить цену</span><button class="service-book" data-book="Чёлка и кончики">Обсудить</button></div>
+      </div>
+      <div class="price-list" role="tabpanel" id="panel-color" aria-labelledby="tab-color" tabindex="0" hidden>
+        <div class="price-row"><div><h3>Окрашивание в один тон</h3><p>Стоимость зависит от длины волос и материалов</p></div><span class="price-value price-consult">По консультации</span><button class="service-book" data-book="Окрашивание в один тон">Обсудить</button></div>
+        <div class="price-row"><div><h3>Окрашивание корней</h3><p>Обновление цвета прикорневой зоны</p></div><span class="price-value price-consult">По консультации</span><button class="service-book" data-book="Окрашивание корней">Обсудить</button></div>
+        <div class="price-row"><div><h3>Тонирование</h3><p>Освежить оттенок и придать цвету глубину</p></div><span class="price-value price-consult">По консультации</span><button class="service-book" data-book="Тонирование">Обсудить</button></div>
+        <div class="price-row"><div><h3>Локоны и праздничная укладка</h3><p>Образ для особенного дня</p></div><span class="price-value price-consult">По консультации</span><button class="service-book" data-book="Локоны и праздничная укладка">Обсудить</button></div>
+        <div class="price-row"><div><h3>Уход для волос</h3><p>Подбор процедуры по состоянию волос</p></div><span class="price-value price-consult">По консультации</span><button class="service-book" data-book="Уход для волос">Обсудить</button></div>
+      </div>
+      <p class="price-note">Указаны ориентировочные цены на стрижки. Итоговую стоимость, наличие дополнительных процедур и расходные материалы уточняйте у мастера при записи.</p>
+      <noscript><p class="price-note">Чтобы обсудить окрашивание, укладку или уход, позвоните: <a href="tel:+78129237576">+7 (812) 923-75-76</a>.</p></noscript>
+    </section>
+
+    <section class="about" id="photos" aria-labelledby="photos-title"><div class="shell">
+      <div class="about-heading reveal"><div><p class="section-kicker">Знакомимся ближе</p><h2 id="photos-title">Ваше место<br><em>для перемен.</em></h2></div><p>Так выглядит вход в парикмахерскую. Мы находимся в цокольном этаже дома 39 на улице Маршала Захарова.</p></div>
+      <div class="gallery gallery-single">
+        <figure class="reveal"><button class="gallery-open" data-image="assets/salon-photo.jpg" data-caption="Вход в цокольный этаж, Маршала Захарова, 39. Фото из Яндекс Карт." aria-label="Увеличить фотографию входа"><img src="assets/salon-photo.jpg" width="960" height="720" loading="lazy" alt="Вход в парикмахерскую в цокольном этаже дома 39"></button><figcaption>Наш вход · Маршала Захарова, 39</figcaption></figure>
+      </div><a class="text-link gallery-link" href="https://yandex.ru/maps/org/parikmakherskaya_1/239424786656/gallery/" target="_blank" rel="noopener noreferrer">Все фотографии на Яндекс Картах</a>
+    </div></section>
+
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title"><div class="reviews-layout shell">
+      <div class="rating-summary reveal"><p class="section-kicker">Слово нашим гостям</p><h2 id="reviews-title">Впечатления,<br><em>которыми делятся.</em></h2><div class="rating-number">4,5<span class="rating-outof"> / 5</span></div><div class="stars" aria-label="Рейтинг 4,5 из 5">★★★★★</div><p>Яндекс Карты · 109 оценок<br><span>На 29 ноября 2026</span></p><a class="btn btn-outline" href="https://yandex.ru/maps/org/parikmakherskaya_1/239424786656/reviews/" target="_blank" rel="noopener noreferrer">Все отзывы</a></div>
+      <div class="review-list">
+        <article class="review-card reveal"><div class="stars" aria-label="5 из 5">★★★★★</div><blockquote>«Мастер работала быстро и аккуратно, полностью учла пожелания».</blockquote><div class="review-author"><strong>Роман Бердиган</strong><span>30 марта</span></div><a class="review-source" href="https://yandex.ru/maps/org/parikmakherskaya_1/239424786656/reviews/" target="_blank" rel="noopener noreferrer">Читать на Яндекс Картах</a></article>
+        <article class="review-card reveal"><div class="stars" aria-label="5 из 5">★★★★★</div><blockquote>«Ходим всей семьёй только замечательной Ларисе».</blockquote><div class="review-author"><strong>Александра Коновалова</strong><span>14 сентября 2025</span></div><a class="review-source" href="https://yandex.ru/maps/org/parikmakherskaya_1/239424786656/reviews/" target="_blank" rel="noopener noreferrer">Читать на Яндекс Картах</a></article>
+        <article class="review-card reveal"><div class="stars" aria-label="5 из 5">★★★★★</div><blockquote>«При этом быстро и очень бережно».</blockquote><div class="review-author"><strong>Ирина Черницкая</strong><span>25 ноября</span></div><a class="review-source" href="https://yandex.ru/maps/org/parikmakherskaya_1/239424786656/reviews/" target="_blank" rel="noopener noreferrer">Читать на Яндекс Картах</a></article>
+        <p class="review-note">Фрагменты отзывов посетителей. Полные тексты и другие мнения — в карточке организации.</p>
+      </div>
+    </div></section>
+
+    <section class="visit shell" id="contacts" aria-labelledby="contacts-title">
+      <div class="contact-panel reveal"><p class="section-kicker">Приходите знакомиться</p><h2 id="contacts-title">Мы рядом.<br><em>Заглядывайте.</em></h2><div class="contact-details"><div><span>Адрес</span><p>Санкт-Петербург,<br>ул. Маршала Захарова, 39<br>Цокольный этаж</p></div><div><span>Каждый день</span><p>10:00–20:00</p></div><div><span>Телефон для записи</span><a href="tel:+78129237576">+7 (812) 923-75-76</a></div></div><div class="contact-actions"><a class="btn btn-primary" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB%D0%B0%20%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%2C%2039&amp;rtt=auto" target="_blank" rel="noopener noreferrer">Построить маршрут</a><button class="btn btn-outline copy-address">Скопировать адрес</button></div><p class="transit-note">Остановка «Улица Маршала Захарова, 62» — примерно в 130 м от салона.</p></div>
+      <div class="map-panel"><iframe title="Парикмахерская №1 на интерактивной Яндекс Карте" src="https://yandex.ru/map-widget/v1/?oid=239424786656&amp;ol=biz&amp;z=16" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    </section>
+    <section class="closing"><div class="closing-inner"><h2>Будем рады<br>видеть вас.</h2><button class="btn" data-book>Записаться на стрижку</button></div></section>
+  </main>
+  <footer><div class="footer-inner"><a class="brand" href="#top"><img class="logo-mark" src="assets/logo.png" width="52" height="52" alt=""><span class="brand-name">Парикмахерская<span class="brand-number">номер 1</span></span></a><p>Маршала Захарова, 39 · Санкт-Петербург<br>Контакты, фото и отзывы: <a href="https://yandex.ru/maps/org/parikmakherskaya_1/239424786656/" target="_blank" rel="noopener noreferrer">Яндекс Карты</a></p><a href="#top">Наверх</a></div></footer>
+  <div class="mobile-bar" aria-label="Быстрые действия"><a class="btn btn-outline" href="#contacts">Как добраться</a><button class="btn btn-primary" data-book>Записаться</button></div>
+  <dialog class="booking-dialog" aria-labelledby="booking-title"><button class="dialog-close" aria-label="Закрыть окно">×</button><p class="section-kicker">Найдём время для вас</p><h2 id="booking-title">Давайте запишемся.</h2><p id="booking-description">Позвоните, чтобы выбрать удобное время и обсудить стрижку с мастером.</p><p class="booking-hours">Ежедневно, 10:00–20:00</p><div class="booking-options"><a class="btn btn-primary booking-call" href="tel:+78129237576"><span>Позвонить</span><span class="booking-phone">+7 (812) 923-75-76</span></a><button class="btn btn-outline copy-phone">Скопировать номер</button></div><p class="booking-hint">Запись подтверждается по телефону.</p></dialog>
+  <dialog class="photo-dialog" aria-label="Просмотр фотографии"><button class="dialog-close" aria-label="Закрыть фотографию">×</button><img src="assets/salon-photo.jpg" alt=""><p class="lightbox-caption"></p><a href="https://yandex.ru/maps/org/parikmakherskaya_1/239424786656/gallery/" target="_blank" rel="noopener noreferrer">Источник: Яндекс Карты</a></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
